@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FitZone, salle de sport à Nabeul : musculation, cardio, boxe, yoga. Découvrez nos activités, tarifs et planning.">
+  <title>FitZone | Salle de sport</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gym-body">
+
+  <nav class="navbar is-fixed-top gym-nav" aria-label="Navigation principale">
+    <div class="navbar-brand">
+      <a class="navbar-item gym-nav__brand" href="#accueil">FIT<span>ZONE</span></a>
+      <a role="button" class="navbar-burger" aria-label="Ouvrir le menu" aria-expanded="false" data-target="gym-menu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+    <div id="gym-menu" class="navbar-menu">
+      <div class="navbar-start">
+        <a class="navbar-item" href="#activites">Activités</a>
+        <a class="navbar-item" href="#tarifs">Tarifs</a>
+        <a class="navbar-item" href="#planning">Planning</a>
+        <a class="navbar-item" href="#coachs">Coachs</a>
+      </div>
+      <div class="navbar-end">
+        <a class="navbar-item" href="index.html">Retour au portfolio</a>
+        <div class="navbar-item">
+          <button class="button btn-gym" data-open-modal>S'inscrire</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="has-navbar-fixed-top">
+
+    <section id="accueil" class="hero is-large gym-hero">
+      <div class="hero-body">
+        <div class="container">
+          <h1 class="gym-hero__title">Dépasse<br>tes <span>limites</span>.</h1>
+          <p class="gym-hero__text">
+            Équipements modernes, coachs diplômés et ambiance motivante.
+            Rejoins FitZone et transforme ton corps, séance après séance.
+          </p>
+          <div class="buttons">
+            <button class="button btn-gym is-large" data-open-modal>Séance d'essai gratuite</button>
+            <a class="button is-light is-outlined is-large" href="#tarifs">Voir les tarifs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activites" class="gym-section">
+      <div class="container">
+        <h2 class="title is-2 section-title">Nos activités</h2>
+        <div class="columns is-multiline">
+
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-image">
+                <img class="service-card__image" src="https://images.unsplash.com/photo-1513351888586-753fe7575b0e?auto=format&fit=crop&w=800&q=70" alt="Athlète soulevant une barre lourde en salle" loading="lazy">
+              </div>
+              <div class="card-content">
+                <h3 class="title is-4 service-card__title">Musculation</h3>
+                <p class="service-card__text">Un espace de plus de 300 m² avec machines guidées et poids libres.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-image">
+                <img class="service-card__image" src="https://images.unsplash.com/photo-1775993167571-cd1ff4cadada?auto=format&fit=crop&w=800&q=70" alt="Salle de cardio avec tapis de course" loading="lazy">
+              </div>
+              <div class="card-content">
+                <h3 class="title is-4 service-card__title">Cardio</h3>
+                <p class="service-card__text">Tapis, vélos et rameurs pour améliorer ton endurance.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-image">
+                <img class="service-card__image" src="https://images.unsplash.com/photo-1553483181-bdc1c7bd00b9?auto=format&fit=crop&w=800&q=70" alt="Entraînement de boxe sur un sac de frappe" loading="lazy">
+              </div>
+              <div class="card-content">
+                <h3 class="title is-4 service-card__title">Boxe</h3>
+                <p class="service-card__text">Cours collectifs d'initiation et de perfectionnement.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-image">
+                <img class="service-card__image" src="https://images.unsplash.com/photo-1677741447985-da1d90c00742?auto=format&fit=crop&w=800&q=70" alt="Cours de yoga en groupe" loading="lazy">
+              </div>
+              <div class="card-content">
+                <h3 class="title is-4 service-card__title">Yoga</h3>
+                <p class="service-card__text">Souplesse, respiration et récupération dans une salle dédiée.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-image">
+                <img class="service-card__image" src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=70" alt="Athlète portant une barre de musculation" loading="lazy">
+              </div>
+              <div class="card-content">
+                <h3 class="title is-4 service-card__title">CrossFit</h3>
+                <p class="service-card__text">Des entraînements intenses et variés, encadrés par un coach.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="card service-card">
+              <div class="card-image">
+                <img class="service-card__image" src="https://images.unsplash.com/photo-1608405059861-b21a68ae76a2?auto=format&fit=crop&w=800&q=70" alt="Cours collectif avec mains en l'air" loading="lazy">
+              </div>
+              <div class="card-content">
+                <h3 class="title is-4 service-card__title">Zumba</h3>
+                <p class="service-card__text">Danse et fitness pour se dépenser dans la bonne humeur.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="tarifs" class="gym-section gym-section--alt">
+      <div class="container">
+        <h2 class="title is-2 section-title">Nos abonnements</h2>
+        <div class="columns is-centered is-vcentered">
+
+          <div class="column is-4">
+            <div class="card plan-card">
+              <div class="card-content">
+                <h3 class="plan-card__name">Basic</h3>
+                <p class="plan-card__price">49 DT <small>/ mois</small></p>
+                <ul class="plan-card__list">
+                  <li>Accès salle de musculation</li>
+                  <li>Espace cardio</li>
+                  <li>Vestiaires et douches</li>
+                </ul>
+                <button class="button btn-gym is-fullwidth" data-open-modal data-plan="Basic">Choisir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="card plan-card plan-card--featured">
+              <div class="card-content">
+                <span class="tag is-warning mb-2">Le plus populaire</span>
+                <h3 class="plan-card__name">Premium</h3>
+                <p class="plan-card__price">79 DT <small>/ mois</small></p>
+                <ul class="plan-card__list">
+                  <li>Tout le pack Basic</li>
+                  <li>Tous les cours collectifs</li>
+                  <li>1 bilan personnalisé</li>
+                </ul>
+                <button class="button btn-gym is-fullwidth" data-open-modal data-plan="Premium">Choisir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="card plan-card">
+              <div class="card-content">
+                <h3 class="plan-card__name">Elite</h3>
+                <p class="plan-card__price">119 DT <small>/ mois</small></p>
+                <ul class="plan-card__list">
+                  <li>Tout le pack Premium</li>
+                  <li>Coaching personnel (4 séances)</li>
+                  <li>Programme nutrition</li>
+                </ul>
+                <button class="button btn-gym is-fullwidth" data-open-modal data-plan="Elite">Choisir</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="planning" class="gym-section">
+      <div class="container">
+        <h2 class="title is-2 section-title">Planning des cours</h2>
+        <div class="table-container">
+          <table class="table is-fullwidth is-hoverable schedule-table">
+            <thead>
+              <tr>
+                <th>Horaire</th>
+                <th>Lundi</th>
+                <th>Mardi</th>
+                <th>Mercredi</th>
+                <th>Jeudi</th>
+                <th>Vendredi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>08:00</td>
+                <td>Yoga</td>
+                <td>Cardio</td>
+                <td>Yoga</td>
+                <td>Cardio</td>
+                <td>Yoga</td>
+              </tr>
+              <tr>
+                <td>12:30</td>
+                <td>CrossFit</td>
+                <td>Boxe</td>
+                <td>CrossFit</td>
+                <td>Boxe</td>
+                <td>CrossFit</td>
+              </tr>
+              <tr>
+                <td>18:00</td>
+                <td>Zumba</td>
+                <td>CrossFit</td>
+                <td>Zumba</td>
+                <td>CrossFit</td>
+                <td>Zumba</td>
+              </tr>
+              <tr>
+                <td>19:30</td>
+                <td>Boxe</td>
+                <td>Yoga</td>
+                <td>Boxe</td>
+                <td>Yoga</td>
+                <td>Cardio</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="coachs" class="gym-section gym-section--alt">
+      <div class="container">
+        <h2 class="title is-2 section-title">Nos coachs</h2>
+        <div class="columns is-centered">
+
+          <div class="column is-3">
+            <div class="card coach-card">
+              <div class="card-content">
+                <img class="coach-card__photo" src="https://images.unsplash.com/photo-1513352098199-8ccf457b35a8?auto=format&fit=crop&w=300&h=300&q=70" alt="Coach Karim en séance de musculation" loading="lazy">
+                <h3 class="title is-5 coach-card__name">Coach Karim</h3>
+                <p>Musculation &amp; CrossFit</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-3">
+            <div class="card coach-card">
+              <div class="card-content">
+                <img class="coach-card__photo" src="https://images.unsplash.com/photo-1758875570185-eaed16371474?auto=format&fit=crop&w=300&h=300&q=70" alt="Coach Sami accompagnant un adhérent" loading="lazy">
+                <h3 class="title is-5 coach-card__name">Coach Sami</h3>
+                <p>Boxe &amp; Cardio</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-3">
+            <div class="card coach-card">
+              <div class="card-content">
+                <img class="coach-card__photo" src="https://images.unsplash.com/photo-1764111585854-e447928a6eeb?auto=format&fit=crop&w=300&h=300&q=70" alt="Coach Yasmine en posture de yoga" loading="lazy">
+                <h3 class="title is-5 coach-card__name">Coach Yasmine</h3>
+                <p>Yoga &amp; Zumba</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="gym-footer">
+    <p>FitZone, Nabeul - Ouvert 7j/7 de 07:00 à 22:00</p>
+    <p>Site fictif créé dans le cadre du mini-projet par
+      <a href="index.html">Amine Garraoui</a>. Photos : Unsplash.</p>
+  </footer>
+
+  <div id="signup-modal" class="modal gym-modal" role="dialog" aria-modal="true" aria-labelledby="signup-title">
+    <div class="modal-background" data-close-modal></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p id="signup-title" class="modal-card-title">Rejoindre FitZone</p>
+        <button class="delete" aria-label="Fermer" data-close-modal></button>
+      </header>
+
+      <form id="signup-form">
+        <section class="modal-card-body">
+          <div class="field">
+            <label class="label" for="signup-name">Nom complet</label>
+            <div class="control">
+              <input id="signup-name" class="input" type="text" placeholder="Ex : Sami Ben Ali" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="signup-email">Email</label>
+            <div class="control">
+              <input id="signup-email" class="input" type="email" placeholder="nom@exemple.com" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="signup-plan">Abonnement</label>
+            <div class="control">
+              <div class="select is-fullwidth">
+                <select id="signup-plan">
+                  <option value="Essai">Séance d'essai gratuite</option>
+                  <option value="Basic">Basic - 49 DT / mois</option>
+                  <option value="Premium">Premium - 79 DT / mois</option>
+                  <option value="Elite">Elite - 119 DT / mois</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="checkbox">
+              <input type="checkbox" required>
+              J'accepte les conditions d'inscription
+            </label>
+          </div>
+        </section>
+
+        <footer class="modal-card-foot">
+          <button type="submit" class="button btn-gym">Valider mon inscription</button>
+          <button type="button" class="button" data-close-modal>Annuler</button>
+        </footer>
+      </form>
+
+      <section id="signup-confirmation" class="modal-card-body is-hidden">
+        <div class="notification is-success is-light">
+          Merci ! Ton inscription est enregistrée. On te contacte très vite par email.
+        </div>
+        <button type="button" class="button is-fullwidth" data-close-modal>Fermer</button>
+      </section>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
